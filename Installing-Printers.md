@@ -6,7 +6,7 @@
 | 117 Corridor | ??? | 10.248.77.16 | DHCP |
 | 118 Bullpen | prn010.music.ndsu.nodak.edu | 10.248.77.21 | DHCP |
 | Faculty Row North | prn002.music.ndsu.nodak.edu | 10.248.77.20 | DHCP |
-| Faculty Row North New | prn004.music.ndsu.edu | 10.248.77.105 | DHCP |
+| Faculty Row North New | prn004.music.ndsu.edu | 10.134.77.105 | DHCP |
 | Faculty Row South | prn007.music.ndsu.nodak.edu | 10.248.77.26 | DHCP |
 | 218 Corridor | prn011.music.ndsu.nodak.edu | 10.248.77.22 | DHCP |
 | Lanier | prn131.DOC-PUB.ndsu.nodak.edu | 10.248.77.51 | DHCP |
