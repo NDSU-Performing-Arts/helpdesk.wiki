@@ -4,7 +4,7 @@
 | 115 New | prn006.music.ndsu.nodak.edu | 10.248.77.29 | DHCP | HP P4015n | 64X |
 | 115 Old | ??? | 10.248.77.24 | DHCP | HP P4015n | 64X |
 | 117 Corridor | ??? | 10.248.77.16 | DHCP | HP P4015n | 64X |
-| 118 Bullpen | prn010.music.ndsu.nodak.edu | 10.248.77.21 | DHCP | DHCP | HP P4015n | 64X |
+| 118 Bullpen | prn010.music.ndsu.nodak.edu | 10.248.77.21 | DHCP | HP P4015n | 64X |
 | Faculty Row South| prn002.music.ndsu.nodak.edu | 10.248.77.20 | DHCP | HP P4015n | 64X |
 | Faculty Row North| prn004.music.ndsu.edu | 10.134.77.105 | DHCP | HP M404dn | 64X |
 | Faculty Row South-decommissioned | prn007.music.ndsu.nodak.edu | 10.248.77.26 | DHCP | HP P4015n | 64X |
