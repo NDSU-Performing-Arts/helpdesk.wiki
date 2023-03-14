@@ -11,4 +11,4 @@ NOTE: You should NOT use Migration Assistant provided with Mac OS. You will need
 Sign up for a time at [https://calendly.com/kylevanderburg/meeting-50](https://calendly.com/kylevanderburg/meeting-50).
 
 ## Installing Printers
-See [Installing Printers](/installing-printers)
+See [Installing Printers](Installing-Printers)
