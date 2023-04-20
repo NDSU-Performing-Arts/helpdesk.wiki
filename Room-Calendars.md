@@ -29,4 +29,4 @@ Please see the following for accessing an ICS link:
 - Click Publish
 - This should generate both an HTML link and ICS link
 
-Currently, the delegates for all of those resources are Tammy Erdmann and Margaret Latterell.
+Currently, the delegates for all of those resources are **Jacoba Iverson** and **Kyle Vanderburg**.
