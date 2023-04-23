@@ -23,3 +23,20 @@ https://support.ricoh.com/bb/html/dr_ut_e/rc3/model/mpc3004/mpc3004.htm
 ## HP 
 
 # PC Installation Instructions
+
+# Lanier User Code Instructions
+**From Vince Anderson, 9/29/21**
+
+The one ‘trick’ I can think of is the saving of the preset for automatically sending the User Code each time you print.  Here are the step I use:
+
+I would first start by opening an office app, Word is the best.  Some Mac apps don’t invoke the User Code field, all Microsoft apps do however.
+
+On the Office app that you picked, go to File/Print.  Make sure you have the Lanier printer selected in the printer name field.
+
+Click on the Up/Down selector button where it currently says Copies/Pages.  A pop up menu will come on the screen.  On this menu is an option called ‘Job Log’, pick that.
+
+On the Job Log page is a check box for ‘Enable User Code’.  Check the box, then type in the code in the field below that.
+
+Now the part that makes this all work repeatably.  Up at the top of the Print dialog window is an Up/Down selector on a field called ‘Presets’.  Click on the Up/Down button and select ‘Save current settings as Preset…’  Now give the Preset a name, I use ‘Lanier’.  Leave the ‘Preset Available For:’ set to ‘Only this printer’.  Click OK at the bottom.
+
+Now click ‘Print’ on the bottom of this dialog window to test.
