@@ -13,7 +13,7 @@
 |Festival Concert Hall|ndsu.musiceducation.festival| 
 |Beckwith Recital Hall|ndsu.musiceducation.beckwith| 
 |109A|ndsu.ensemble.room|
-|216B| | 
+|216B|ndsu.musiceduation.216b* Working its way through the system| 
 
 # ICS Links
 Please see the following for accessing an ICS link:
