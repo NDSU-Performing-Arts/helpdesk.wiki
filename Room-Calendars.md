@@ -1,6 +1,8 @@
 # Room List
 |Room|Name|
 |---|---|
+|104 (Green Room)|ndsu.musiceducation.greenroom.104| 
+|109A|ndsu.ensemble.room| 
 |111|ndsu.musiceducation.room.111|
 |113|ndsu.musiceducation.room.113|
 |117|ndsu.musiceducation.room.117|
@@ -9,11 +11,14 @@
 |122 (Choir Room)|ndsu.musiceducation.room.122|
 |207 (Faculty Lounge)|ndsu.musiceducation.room.207| 
 |229 (Piano Lab)|ndsu.musiceducation.lab.229| 
-|104 (Green Room)|ndsu.musiceducation.greenroom.104| 
+|216B|ndsu.musiceduation.216b| 
 |Festival Concert Hall|ndsu.musiceducation.festival| 
+|FCH Dressing Room A|ndsu.musiceducation.festival.dra* with IT|
+|FCH Dressing Room B|ndsu.musiceducation.festival.drb* with IT|
 |Beckwith Recital Hall|ndsu.musiceducation.beckwith| 
+|Atrium|ndsu.musiceducation.atrium* with IT|
 |109A|ndsu.ensemble.room|
-|216B|ndsu.musiceduation.216b* Working its way through the system| 
+|216B|ndsu.musiceduation.216b| 
 
 # ICS Links
 Please see the following for accessing an ICS link:
@@ -32,4 +37,14 @@ Please see the following for accessing an ICS link:
 # Calendar Delegation & Ownership
 Changing ownership requires a ticket with IT.
 
-Currently, the delegates for all of those resources are **Jacoba Iverson** and **Kyle Vanderburg**.
+Currently, the delegates for all of those resources are **Jacoba Iverson**, **Kyle Vanderburg**, and **James Fornes**.
+
+# Calendar Settings
+Access settings by logging in to Outlook.com/ndus.edu, clicking user picture, then selecting "open a different mailbox"
+
+Settings
+Calendar
+Events and Invitations: Unselect "Add online meeting to all meetings"
+Resource Scheduling: Select Allow Conflicts, leave at zero.
+Schedule Permissions: All: Specific people and groups: Jacoba and James.
+
