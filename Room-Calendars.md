@@ -17,7 +17,6 @@
 |FCH Dressing Room B|ndsu.musiceducation.festival.drb* with IT|
 |Beckwith Recital Hall|ndsu.musiceducation.beckwith| 
 |Atrium|ndsu.musiceducation.atrium* with IT|
-|216B|ndsu.musiceduation.216b| 
 
 # ICS Links
 Please see the following for accessing an ICS link:
