@@ -17,7 +17,6 @@
 |FCH Dressing Room B|ndsu.musiceducation.festival.drb* with IT|
 |Beckwith Recital Hall|ndsu.musiceducation.beckwith| 
 |Atrium|ndsu.musiceducation.atrium* with IT|
-|109A|ndsu.ensemble.room|
 |216B|ndsu.musiceduation.216b| 
 
 # ICS Links
@@ -40,11 +39,15 @@ Changing ownership requires a ticket with IT.
 Currently, the delegates for all of those resources are **Jacoba Iverson**, **Kyle Vanderburg**, and **James Fornes**.
 
 # Calendar Settings
-Access settings by logging in to Outlook.com/ndus.edu, clicking user picture, then selecting "open a different mailbox"
+Access settings by logging in to Outlook.com/ndus.edu, clicking user picture, then selecting "open another mailbox," then typing in the calendar name.
 
-Settings
-Calendar
-Events and Invitations: Unselect "Add online meeting to all meetings"
-Resource Scheduling: Select Allow Conflicts, leave at zero.
+## Settings
+### Calendar
+#### Events and Invitations
+Unselect "Add online meeting to all meetings"
+
+#### Resource Scheduling
+Select Allow Conflicts, leave at zero.
+
 Schedule Permissions: All: Specific people and groups: Jacoba and James.
 
