@@ -13,10 +13,10 @@
 |229 (Piano Lab)|ndsu.musiceducation.lab.229| 
 |216B|ndsu.musiceduation.216b| 
 |Festival Concert Hall|ndsu.musiceducation.festival| 
-|FCH Dressing Room A|ndsu.musiceducation.festival.dra* with IT|
-|FCH Dressing Room B|ndsu.musiceducation.festival.drb* with IT|
+|FCH Dressing Room A|ndsu.musiceducation.festival.dra|
+|FCH Dressing Room B|ndsu.musiceducation.festival.drb|
 |Beckwith Recital Hall|ndsu.musiceducation.beckwith| 
-|Atrium|ndsu.musiceducation.atrium* with IT|
+|Atrium|ndsu.musiceducation.atrium|
 
 # ICS Links
 Please see the following for accessing an ICS link:
