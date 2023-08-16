@@ -4,8 +4,22 @@ Certificate of Liability Insurance must be attached to the Facilities Use Agreem
 * NDSU must be listed as “additional insured”
 
 New money amounts
-* $375,000 per person
-* $1 million per occurrence
+
+2023-24
+* $406,250 per person
+* $1,625,000 per occurrence
+
+2024-25
+* 437,500 per person
+* 1,750,000 per occurrence
+
+2025-26
+* 468,750 per person
+* 1,875,000 per occurrence
+
+2026-27
+* 500,000 per person
+* 2,000,000 per occurrence
 
 Example Text:
 * Certificate holder, North Dakota State University, is included as additional insured in respects to general liability coverage as required by contract.
