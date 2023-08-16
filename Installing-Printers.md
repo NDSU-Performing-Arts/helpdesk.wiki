@@ -2,7 +2,7 @@
 | Location | Name  | IP | Config | Model | Toner |
 | --- | --- | --- | --- | --- | --- |
 | 115 New | prn006.music.ndsu.nodak.edu | 10.248.77.29 | DHCP | HP P4015n | 64X |
-| 115 Old | ??? | 10.248.77.24 | DHCP | HP P4015n | 64X |
+| 115 Old | prn007.fine-arts.ndsu.nodak.edu | 10.248.77.24 | HP m602dn | |
 | 117 Corridor | prn009.music.ndsu.nodak.edu | 10.248.77.16 | DHCP | HP P4015n | 64X |
 | 118 Bullpen | prn010.music.ndsu.nodak.edu | 10.248.77.21 | DHCP | HP P4015n | 64X |
 | Faculty Row South| prn002.music.ndsu.edu | 10.134.77.106 | DHCP | HP P4015n | 64X |
@@ -22,7 +22,6 @@
 | 116 | prn012.music.ndsu.nodak.edu | 10.248.77.15 | HP P4015 | |
 | 115 | prn004.music.ndsu.nodak.edu | 10.248.77.18 | HP 4250 | |
 | 218G | prn003.music.ndsu.nodak.edu | 10.248.77.23 | Brother 2070n | |
-| 115 | prn007.fine-arts.ndsu.nodak.edu | 10.248.77.24 | HP m602dn | |
 | 229 | prn001.music.ndsu.nodak.edu | 10.248.77.25 | UNK | |
 | 115C | prn006.fine-arts.ndsu.nodak.edu | 10.248.77.27 | HP 5500 | |
 | CNDY? | prn006.music.ndsu.nodak.edu | 10.248.77.29 | HP p4015 | |
