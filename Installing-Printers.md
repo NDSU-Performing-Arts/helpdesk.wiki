@@ -1,31 +1,22 @@
 # Printer IP Addresses
 | Location | Name  | IP |  Model | Toner |
 | --- | --- | --- | --- | --- |
+| Faculty Row South| prn002.music.ndsu.edu | 10.134.77.106 | HP P4015n | 64X |
+| Faculty Row North| prn004.music.ndsu.edu | 10.134.77.105 | HP M404dn | 58X |
+| Lanier New | prn057.DOC-PUB.ndsu.nodak.edu | 10.134.77.103 | Lanier | ??? |
+| 107/James | prn014.music.ndsu.edu | 10.134.77.104 | HP M209dwe | ??? |
+
+# To Be Updated
+| Location | Name  | IP | Model | Toner |
+| --- | --- | --- | --- |  --- |
 | 115 New | prn006.music.ndsu.nodak.edu | 10.248.77.29 | HP P4015n | 64X |
 | 115 Old | prn007.fine-arts.ndsu.nodak.edu | 10.248.77.24 | HP m602dn | |
 | 117 Corridor | prn009.music.ndsu.nodak.edu | 10.248.77.16 | HP P4015n | 64X |
 | 118 Bullpen | prn010.music.ndsu.nodak.edu | 10.248.77.21 | HP P4015n | 64X |
-| Faculty Row South| prn002.music.ndsu.edu | 10.134.77.106 | HP P4015n | 64X |
-| Faculty Row North| prn004.music.ndsu.edu | 10.134.77.105 | HP M404dn | 58X |
-| Faculty Row South-decommissioned | prn007.music.ndsu.nodak.edu | 10.248.77.26 | HP P4015n | 64X |
 | 218 Corridor | prn011.music.ndsu.nodak.edu | 10.248.77.22 | HP P4015n | 64X |
-| Lanier Old | prn131.DOC-PUB.ndsu.nodak.edu | 10.248.77.51 | Lanier | ??? |
-| Lanier New | prn057.DOC-PUB.ndsu.nodak.edu | 10.134.77.103 | Lanier | ??? |
 | 103/Dave | prn009.music.ndsu.nodak.edu | 10.248.77.14 | HP 4200 | ??? |
-| 107/James - Decommissioned? | prn008.music.ndsu.nodak.edu | 10.248.77.28 | HP P4055dn | ??? |
-| 107/Matt | prn014.music.ndsu.edu | 10.134.77.104 | HP M209dwe | ??? |
+| 107/Matt | prn008.music.ndsu.nodak.edu | 10.248.77.28 | HP --- | ??? |
 | ASK 107 | prn005.fine-arts.ndsu.nodak.edu | 10.248.77.10 | HP P4015 | |
-
-# Unknown Printers
-| Location | Name  | IP | Model | Toner |
-| --- | --- | --- | --- |  --- |
-| 116 | prn012.music.ndsu.nodak.edu | 10.248.77.15 | HP P4015 | |
-| 115 | prn004.music.ndsu.nodak.edu | 10.248.77.18 | HP 4250 | |
-| 218G | prn003.music.ndsu.nodak.edu | 10.248.77.23 | Brother 2070n | |
-| 229 | prn001.music.ndsu.nodak.edu | 10.248.77.25 | UNK | |
-| 115C | prn006.fine-arts.ndsu.nodak.edu | 10.248.77.27 | HP 5500 | |
-| CNDY? | prn006.music.ndsu.nodak.edu | 10.248.77.29 | HP p4015 | |
-| 115 | prn008.fine-arts.ndsu.nodak.edu | 10.248.77.50 | HP cm2320fxi | |
 
 # Mac Installation Instructions
 ## Lanier Drivers
