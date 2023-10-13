@@ -12,7 +12,7 @@
 | Location | Name  | IP | Model | Toner |
 | --- | --- | --- | --- |  --- |
 | 115 New | prn006.music.ndsu.nodak.edu | 10.248.77.29 | HP P4015n | 64X |
-| 117 Corridor | prn009.music.ndsu.nodak.edu | 10.248.77.16 | HP P4015n | 64X |
+| 117 Corridor | prn009.fine-arts.ndsu.nodak.edu | 10.248.77.16 | HP P4015n | 64X |
 | 118 Bullpen | prn010.music.ndsu.nodak.edu | 10.248.77.21 | HP P4015n | 64X |
 | 218 Corridor | prn011.music.ndsu.nodak.edu | 10.248.77.22 | HP P4015n | 64X |
 | ASK 107 | prn005.fine-arts.ndsu.nodak.edu | 10.248.77.10 | HP P4015 | 64X |
