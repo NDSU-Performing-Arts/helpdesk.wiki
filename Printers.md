@@ -1,7 +1,7 @@
 # Printer IP Addresses
 | Location | Name  | IP |  Model | Toner |
 | --- | --- | --- | --- | --- |
-| Lanier New | prn057.DOC-PUB.ndsu.nodak.edu | 10.134.77.103 | Lanier | ??? |
+| Lanier New | prn057.DOC-PUB.ndsu.edu | 10.134.77.103 | Lanier | ??? |
 | Faculty Row South| prn002.music.ndsu.edu | 10.134.77.106 | HP P4015n | 64X |
 | Faculty Row North| prn004.music.ndsu.edu | 10.134.77.105 | HP M404dn | 58X |
 | 103/Dave | prn009.music.ndsu.edu | 10.134.77.108 | HP 4200 | 38A |
