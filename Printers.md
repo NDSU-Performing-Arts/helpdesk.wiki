@@ -7,14 +7,16 @@
 | 103/Dave | prn009.music.ndsu.edu | 10.134.77.108 | HP 4200 | 38A |
 | 107/James | prn014.music.ndsu.edu | 10.134.77.104 | HP M209dwe | 134X |
 | 107/Pub | prn008.music.ndsu.edu | 10.134.77.107 | HP OfficeJet Pro X451dn | 971XL |
+| 115 New | prn006.music.ndsu.edu | 10.134.77.109 | HP P4015n | 64X |
+| 118 Bullpen | prn010.music.ndsu.edu | 10.134.77.110 | HP P4015n | 64X |
+| 218 Corridor | prn011.music.ndsu.edu | 10.134.77.111 | HP P4015n | 64X |
+
+
 
 # To Be Updated
 | Location | Name  | IP | Model | Toner |
 | --- | --- | --- | --- |  --- |
-| 115 New | prn006.music.ndsu.nodak.edu | 10.248.77.29 | HP P4015n | 64X |
 | 117 Corridor | prn009.fine-arts.ndsu.nodak.edu | 10.248.77.16 | HP P4015n | 64X |
-| 118 Bullpen | prn010.music.ndsu.nodak.edu | 10.248.77.21 | HP P4015n | 64X |
-| 218 Corridor | prn011.music.ndsu.nodak.edu | 10.248.77.22 | HP P4015n | 64X |
 | ASK 107 | prn005.fine-arts.ndsu.nodak.edu | 10.248.77.10 | HP P4015 | 64X |
 
 # Mac Installation Instructions
