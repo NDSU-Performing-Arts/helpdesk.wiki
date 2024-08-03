@@ -16,8 +16,8 @@
 # To Be Updated
 | Location | Name  | IP | Model | Toner |
 | --- | --- | --- | --- |  --- |
-| 117 Corridor | prn009.fine-arts.ndsu.nodak.edu | 10.248.77.16 | HP P4015n | 64X |
-| ASK 107 | prn005.fine-arts.ndsu.nodak.edu | 10.248.77.10 | HP P4015 | 64X |
+| 117 Corridor (pending move) | prn009.fine-arts.ndsu.nodak.edu | 10.248.77.16 | HP P4015n | 64X |
+| ASK 107 (pending removal) | prn005.fine-arts.ndsu.nodak.edu | 10.248.77.10 | HP P4015 | 64X |
 
 # Mac Installation Instructions
 ## Lanier Drivers
