@@ -1,3 +1,5 @@
+Printer IP addresses can be found at [Printers](https://github.com/NDSU-Performing-Arts/helpdesk/wiki/Printers)
+
 # Livestreaming
 ## Askanase
 |Device|IP|
