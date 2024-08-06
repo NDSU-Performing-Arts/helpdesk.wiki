@@ -8,16 +8,9 @@
 | 107/James | prn014.music.ndsu.edu | 10.134.77.104 | HP M209dwe | 134X |
 | 107/Pub | prn008.music.ndsu.edu | 10.134.77.107 | HP OfficeJet Pro X451dn | 971XL |
 | 115 New | prn006.music.ndsu.edu | 10.134.77.109 | HP P4015n | 64X |
+| 117 Corridor | prn012.music.ndsu.edu | 10.134.77.112 | HP P4015n | 64X |
 | 118 Bullpen | prn010.music.ndsu.edu | 10.134.77.110 | HP P4015n | 64X |
 | 218 Corridor | prn011.music.ndsu.edu | 10.134.77.111 | HP P4015n | 64X |
-
-
-
-# To Be Updated
-| Location | Name  | IP | Model | Toner |
-| --- | --- | --- | --- |  --- |
-| 117 Corridor (pending move) | prn009.fine-arts.ndsu.nodak.edu | 10.248.77.16 | HP P4015n | 64X |
-| ASK 107 (pending removal) | prn005.fine-arts.ndsu.nodak.edu | 10.248.77.10 | HP P4015 | 64X |
 
 # Mac Installation Instructions
 ## Lanier Drivers
