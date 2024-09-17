@@ -11,7 +11,7 @@
 |122 (Choir Room)|ndsu.musiceducation.room.122|
 |207 (Faculty Lounge)|ndsu.musiceducation.room.207| 
 |229 (Piano Lab)|ndsu.musiceducation.lab.229| 
-|216B|ndsu.musiceduation.216b| 
+|216B|ndsu.musiceducation.216b| 
 |Festival Concert Hall|ndsu.musiceducation.festival| 
 |FCH Dressing Room A|ndsu.musiceducation.festival.dra|
 |FCH Dressing Room B|ndsu.musiceducation.festival.drb|
@@ -36,7 +36,8 @@ Please see the following for accessing an ICS link:
 # Calendar Delegation & Ownership
 Changing ownership requires a ticket with IT.
 
-Currently, the delegates for all of those resources are **Jacoba Iverson**, **Kyle Vanderburg**, and **James Fornes**.
+Currently, the delegates for all of those resources are **Jacoba Iverson**, **Kyle Vanderburg**, and **Laura Johnson**. 
+**Dave Huber** is able to view all details for Halls, Green Room, Atrium, Dressing Rooms, and Offsite.
 
 # Calendar Settings
 Access settings by logging in to Outlook.com/ndus.edu, clicking user picture, then selecting "open another mailbox," then typing in the calendar name.
