@@ -18,7 +18,7 @@ Example Text:
 * North Dakota State University as additional insured with respects to the general liability coverage.
 * See Endorsement PEGL620 - Honor Roll Elite General Liability Enhancement - Page 10 through 15 Automatic Additional Insureds a. When Required by
 Contract or Agreement.
-* Re: NDIRS: "The ND Insurance Reserve Fund acts much like the one the universities (state entities) use, and as such they are not allowed to list another agency/individual as an additional per the ND Century Code." (guidance received from University Police and Safety Office, 10/4/24)
+* Re: NDIRF: "The ND Insurance Reserve Fund acts much like the one the universities (state entities) use, and as such they are not allowed to list another agency/individual as an additional per the ND Century Code." (guidance received from University Police and Safety Office, 10/4/24)
 
 ## Past Money Amounts
 2023-24
