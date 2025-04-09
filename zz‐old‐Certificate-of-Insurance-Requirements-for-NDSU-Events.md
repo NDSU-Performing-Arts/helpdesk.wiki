@@ -1,3 +1,5 @@
+# CONTENT IS ARCHIVED
+
 Certificate of Liability Insurance must be attached to the Facilities Use Agreement
 
 * Check your policy dates for expiration
