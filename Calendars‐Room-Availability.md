@@ -50,5 +50,5 @@ Unselect "Add online meeting to all meetings"
 #### Resource Scheduling
 Select Allow Conflicts, leave at zero.
 
-Schedule Permissions: All: Specific people and groups: Jacoba and James.
+Schedule Permissions: All: Specific people and groups: Jacoba and Laura.
 
