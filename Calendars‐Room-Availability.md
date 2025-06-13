@@ -9,6 +9,7 @@
 |118 (Band Room)|ndsu.musiceducation.room.118|
 |120 (Welk Room)|ndsu.musiceducation.room.120|
 |122 (Choir Room)|ndsu.musiceducation.room.122|
+|146a (New Medium Rehearsal Space)|ndsuroom146A|
 |207 (Faculty Lounge)|ndsu.musiceducation.room.207| 
 |229 (Piano Lab)|ndsu.musiceducation.lab.229| 
 |216B|ndsu.musiceducation.216b| 
