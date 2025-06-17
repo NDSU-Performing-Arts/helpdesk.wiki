@@ -10,9 +10,9 @@
 |BMUS|TRK-PREVO|Pre-Vocal performance|Vocal Perf w/o Barrier| 
 |BMUS|TRK-PRECP|Pre-Composition|Composition w/o Perf Barrier & Comp Barrier| 
 |---|---|---|---|
-|BMUS|OPT-MUSMV|Vocal performance (Barrier Passed)|
-|BMUS|OPT-MUSEDV|Vocal music ed (Barrier Passed & SOE Admit)|
-|BMUS|OPT-MUSMI|Instrumental performance (Barrier Passed)|
-|BMUS|OPT-MUSED|Instrumental music ed (Barrier Passed & SOE Admit)|
-|BMUS|OPT-MUSMN|Piano performance (Barrier Passed)|
-|BMUS|OPT-MUSMCP|Composition (Perf Barrier & Comp Barrier Passed)|
+|BMUS|OPT-MUSMV|Vocal performance |Vocal Perf-Barrier Passed|
+|BMUS|OPT-MUSEDV|Vocal music ed | Vocal Mus Ed-Barrier Passed & SOE Admit|
+|BMUS|OPT-MUSMI|Instrumental performance| Inst Perf-Barrier Passed|
+|BMUS|OPT-MUSED|Instrumental music ed| Inst Mus Ed-Barrier Passed & SOE Admit|
+|BMUS|OPT-MUSMN|Piano performance|Piano Perf-Barrier Passed|
+|BMUS|OPT-MUSMCP|Composition|Composition-Perf Barrier & Comp Barrier Passed|
