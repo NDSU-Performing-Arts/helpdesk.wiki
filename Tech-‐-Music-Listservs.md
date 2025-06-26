@@ -1,3 +1,8 @@
+# Reminders
+- Listservs cannot be BCC'd
+- Some listservs are set to reply to sender, some are set to reply to list. Check who you're replying to before replying.
+
+# Music Listservs
 The Challey School of Music currently maintains the following listservs:
 
 |Address|Membership|Permissions|Owners|
