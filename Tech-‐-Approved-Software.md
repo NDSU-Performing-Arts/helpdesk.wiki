@@ -4,19 +4,11 @@
 |Ives Scheduler|2025-04-07|Kyle|Calendly Replacement|
 |Soundcloud|2025-07-17|Kyle|Online Music Distribution|
 |Vimeo|2025-05-01|Kyle|Livestreaming|
-|Sibelius|  |All|Music Notation|
-|MuseScore|  |All|Music Notation|
-|Adobe Creative Cloud|  |Chelsey|Publication Design|
-|Finale|  |Poor finale users :(|Music Notation|
+|Sibelius|2025-08-12|All|Music Notation|
+|MuseScore|2025-08-12|All|Music Notation|
+|Finale|2025-08-12|Poor finale users :(|Music Notation|
 |Dorico|  |Kelly et al?|Music Notation|
 |Showare|  |Laura|Online Ticketing|
-|Zoom|  |Everyone|Communications|
-|Google Suite|  |Everyone|Online Suite|
-|Blackboard|  |Everyone|LLM|
-|Peoplesoft|  |Everyone|HRMS, Campus Connnection|
-|Microsoft Office|  |Everyone|Office Software|
-|Microsoft Windows|  |PC Users|Operating System|
-|Apple MacOS|  |Mac Users|Operating System|
 |Liszt|In Progress|All|Music Functions|
 |Canva|  |Chelsey & Connor|Publication Design|
 |Pyware|  |Connor|Marching Band Show Design|
@@ -24,10 +16,23 @@
 |Drum School|  |Cassie|Music Theory|
 |Spotify|  |Cassie|Music Theory|
 |Docusign|  |All|Signing Documents|
-|Github|  |Kyle|Info Repository|
-|Drupal|  |Kyle & Chelsey|Website CMS|
+|Github|2025-08-12|Kyle|Info Repository|
 |Ultimate Drill Book|  |Connor|Marching Band|
 |Beam|  |Connor|Marching Band|
 |BandWindow|  |Connor|Marching Band|
+
+## Software Approvals handled by other entities
+|Software|Jurisdiction|Primary User|Purpose|
+|---|---|---|---|
+|Adobe Creative Cloud|NDSU|Chelsey|Publication Design|
+|Microsoft Office|NDSU|Everyone|Office Software|
+|Microsoft Windows|NDSU|PC Users|Operating System|
+|Apple MacOS|NDSU|Mac Users|Operating System|
+|Drupal|NDSU|Kyle & Chelsey|Website CMS|
+|Zoom|NDSU|Everyone|Communications|
+|Google Suite|NDSU|Everyone|Online Suite|
+|Blackboard|NDUS|Everyone|LLM|
+|Peoplesoft|NDUS|Everyone|HRMS, Campus Connnection|
+
 
 
