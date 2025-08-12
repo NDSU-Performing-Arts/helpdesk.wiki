@@ -7,12 +7,12 @@
 |Sibelius|2025-08-12|All|Music Notation|
 |MuseScore|2025-08-12|All|Music Notation|
 |Finale|2025-08-12|Poor finale users :(|Music Notation|
-|Dorico|  |Kelly et al?|Music Notation|
+|Dorico|2025-08-12|Kelly et al?|Music Notation|
 |Showare|  |Laura|Online Ticketing|
 |Liszt|In Progress|All|Music Functions|
 |Canva|  |Chelsey & Connor|Publication Design|
 |Pyware|  |Connor|Marching Band Show Design|
-|Tonal Energy|  |Cassie|Music Theory|
+|Tonal Energy|2025-08-12|Cassie|Music Theory|
 |Drum School|  |Cassie|Music Theory|
 |Spotify|  |Cassie|Music Theory|
 |Docusign|  |All|Signing Documents|
