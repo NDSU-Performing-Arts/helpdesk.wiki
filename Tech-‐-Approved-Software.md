@@ -20,6 +20,7 @@
 |Ultimate Drill Book|  |Connor|Marching Band|
 |Beam|  |Connor|Marching Band|
 |BandWindow|  |Connor|Marching Band|
+|Davinci Resolve|  |Daniel|Video Editing|
 
 ## Software Approvals handled by other entities
 |Software|Jurisdiction|Primary User|Purpose|
