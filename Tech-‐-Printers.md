@@ -25,7 +25,7 @@
 1. Under "Use" change the option to "Autodetect." The HP LaserJet M610 M611 M612 should appear.
 1. Click "Add."
 
-[[https://github.com/NDSU-Performing-Arts/helpdesk/blob/main/Mac-AddPrint1.png|Add Printer Dialog]]
+[[https://github.com/NDSU-Performing-Arts/helpdesk/blob/main/Mac-AddPrint2.png|Add Printer Dialog]]
 
 ## Lanier Drivers
 https://support.ricoh.com/bb/html/dr_ut_e/rc3/model/mpc3004/mpc3004.htm
