@@ -22,7 +22,7 @@ https://support.ricoh.com/bb/html/dr_ut_e/rc3/model/mpc3004/mpc3004.htm
 
 # PC Installation Instructions
 
-# Lanier User Code Instructions
+# Old Lanier User Code Instructions
 **From Vince Anderson, 9/29/21**
 
 The one ‘trick’ I can think of is the saving of the preset for automatically sending the User Code each time you print.  Here are the step I use:
