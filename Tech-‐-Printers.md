@@ -4,7 +4,7 @@
 | Lanier New | prn057.DOC-PUB.ndsu.edu | 10.134.77.103 | Lanier | ??? |
 | OFFLINE Faculty Row South| prn002.music.ndsu.edu | 10.134.77.106 | HP P4015n | 64X |
 | OFFLINE Faculty Row North| prn004.music.ndsu.edu | 10.134.77.105 | HP M404dn | 58X |
-| Faculty Row North| xx | 10.134.xx | HP M611 | 147X |
+| Faculty Row North| prn013.music.ndsu.edu | 10.134.77.113 | HP M611 | 147X |
 | 103/Dave | prn009.music.ndsu.edu | 10.134.77.108 | HP 4200 | 38A |
 | 107/Laura | prn014.music.ndsu.edu (Not on network) | 10.134.77.104 | HP M209dwe | 134X |
 | 107/Pub | prn008.music.ndsu.edu | 10.134.77.107 | HP OfficeJet Pro X451dn | 971XL |
