@@ -27,6 +27,18 @@
 
 [[https://github.com/NDSU-Performing-Arts/helpdesk/blob/main/Mac-AddPrint2.png|Add Printer Dialog]]
 
+### 115 (First Floor)
+
+1. (Optional): If you are using an NDSU-IT supported computer, open the privileges app (usually the green padlock next to the Finder icon).
+1. In Settings, navigate to Printers (towards bottom of list).
+1. Click the globe at the top of the window.
+1. Input the address prn006.music.ndsu.edu, and select HP Jetdirect - Socket under Protocol.
+1. Under "Name" change the name to whatever you'd like.
+1. Under "Use," click "select software" and navigate to HP LaserJet Series PCL 4/5.
+1. Click "Add."
+
+[[https://github.com/NDSU-Performing-Arts/helpdesk/blob/main/Mac-AddPrint3.png|Add Printer Dialog]]
+
 ## Lanier Drivers
 https://support.ricoh.com/bb/html/dr_ut_e/rc3/model/mpc3004/mpc3004.htm
 
