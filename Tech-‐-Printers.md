@@ -14,6 +14,18 @@
 | OFFLINE 218 Corridor | prn011.music.ndsu.edu | 10.134.77.111 | HP P4015n | 64X |
 
 # Mac Installation Instructions
+## HP Printers
+### Faculty Row North (Second Floor)
+
+1. (Optional): If you are using an NDSU-IT supported computer, open the privileges app (usually the green padlock next to the Finder icon).
+1. In Settings, navigate to Printers (towards bottom of list).
+1. Click the globe at the top of the window.
+1. Input the address prn013.music.ndsu.edu, and select HP Jetdirect - Socket under Protocol.
+1. Under "Name" change the name to whatever you'd like.
+1. Under "Use" change the option to "Autodetect." The HP LaserJet M610 M611 M612 should appear.
+1. Click "Add."
+[Mac-AddPrint2.png](https://github.com/NDSU-Performing-Arts/helpdesk/blob/main/Mac-AddPrint2.png)
+
 ## Lanier Drivers
 https://support.ricoh.com/bb/html/dr_ut_e/rc3/model/mpc3004/mpc3004.htm
 
